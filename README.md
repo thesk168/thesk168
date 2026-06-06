@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm soham kadam</h1>
-<h3 align="center">A passionate frontend develoJunior Software Engineer | Python, AI APIs & Local Models | Creating Intelligent Apps | AI Integration Engineer | Rapid Application Developmentper from India</h3>
+<h3 align="center">Junior Software Engineer specializing in Python, AI integration, and rapid app development.</h3>
 
 
 
